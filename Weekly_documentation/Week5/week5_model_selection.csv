@@ -1,0 +1,2 @@
+Selected_Method,Selection_Rationale,Holdout_MAE,Holdout_RMSE,Holdout_WAPE (%),Lowest_Cost_Method,Evaluation_Period,Data_Leakage_Eliminated,Cost_Formula_Corrected
+SMA_12M,Lowest 6-month holdout MAE with verified multi-origin backtest stability,20.880965959579537,145.0835024509445,49.710556957989766,SMA_6M,"2023-04 to 2023-09 (18,456 test observations)",True,True
