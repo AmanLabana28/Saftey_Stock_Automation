@@ -1,0 +1,70 @@
+1. What is a Supply Chain?
+
+A Supply Chain is the complete network involved in producing and delivering a product to the customer.
+Includes:-
+
+Raw Material Supplier
+        ↓
+Manufacturer
+        ↓
+Warehouse
+        ↓
+Distributor
+        ↓
+Retailer
+        ↓
+Customer
+
+Example:-
+
+Lithium Mine
+      ↓
+Battery Manufacturer
+      ↓
+Apple Factory
+      ↓
+Apple Warehouse
+      ↓
+Indian Distributor
+      ↓
+Croma Store
+      ↓
+Aman buys the iPhone
+
+2. What is Supply Chain Management (SCM)?
+
+Supply Chain Management (SCM) is the process of planning, monitoring, and optimizing the movement of goods, information, and money from suppliers to customers.
+
+Its objectives are:
+Deliver products on time
+Reduce costs
+Avoid stock shortages
+Reduce excess inventory
+Improve customer satisfaction
+
+
+3. What is Inventory?
+
+Inventory is everything a company stores for future use or sale.
+
+Examples:
+Raw materials
+Semi-finished products
+Finished goods
+Spare parts
+
+For Amazon:
+Mobile phones
+Laptops
+Headphones
+Charger
+
+4. What is Inventory Management?
+
+Inventory Management is the process of deciding:
+What to stock
+How much to stock
+When to reorder
+Where to store it
+The goal is to ensure products are available when customers need them without tying up too much money in inventory.
+Inventory management is a process of keeping right amount of products in stock so they are available when customer needs them
